@@ -36,7 +36,7 @@ A Java program that solves Sudoku puzzles using a **backtracking algorithm** and
 
 ## 📸 Screenshot
 
-![Sudoku Solver GUI](image/image.png)  
+![Sudoku Solver GUI](image/image.jpg)  
 *Interactive 9x9 Sudoku grid with Solve and Clear buttons.*
 
 ---
