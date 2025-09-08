@@ -1,0 +1,11 @@
+
+*.class
+*.idea/
+*.vscode/
+*.classpath
+*.project
+*.settings/
+*.log
+
+.DS_Store
+Thumbs.db
