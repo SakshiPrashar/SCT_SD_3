@@ -54,7 +54,7 @@ A Java program that solves Sudoku puzzles using a **backtracking algorithm** and
 **File Structure**
 SudokuSolver/
 ├─ image/
-│   └─ image.png      
+│   └─ image.jpg      
 ├─ .gitignore
 ├─ SudokuSolverGUI.java
 ├─ SudokuSolverGUI.class
